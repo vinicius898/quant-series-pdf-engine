@@ -6,6 +6,12 @@
 ![StatsForecast](https://img.shields.io/badge/StatsForecast-Econometria-red?style=for-the-badge)
 ![FPDF2](https://img.shields.io/badge/FPDF2-PDF_Automation-lightgrey?style=for-the-badge)
 
+
+<img width="1365" height="604" alt="brave_screenshot_63d06e2d43960e5bb9 gradio live" src="https://github.com/user-attachments/assets/f59f5f73-a996-4e91-b42f-b8a22b9e80a7" />
+
+<img width="641" height="589" alt="Captura de tela_2-8-2026_205644_" src="https://github.com/user-attachments/assets/c24abec4-f399-480c-87d6-9661731cbd3c" />
+
+
 ## 📌 Visão Executiva
 
 Este projeto consolida um **pipeline quantitativo de ponta a ponta**, demonstrando a transição de um ambiente de pesquisa acadêmica (focado em rigor estatístico e econométrico) para um **produto de dados interativo** voltado para o usuário final.
@@ -47,3 +53,5 @@ Caso deseje rodar a aplicação em sua própria máquina, siga os passos abaixo:
 ```bash
 git clone [https://github.com/vinicius898/quant-series-pdf-engine.git](https://github.com/vinicius898/quant-series-pdf-engine.git)
 cd quant-series-pdf-engine
+
+
